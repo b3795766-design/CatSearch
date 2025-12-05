@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>CatSearch – Results</title>
+</head>
+
+<body style="font-family: monospace; margin: 20px; background-color: #f2e6d9;">
+
+<h1 style="text-align: center;">CatSearch</h1>
+
+<!-- Поисковая строка -->
+<form action="/search" method="GET" style="text-align: center; margin-bottom: 20px;">
+    <input type="text" name="q" value="{{query}}" style="width: 200px; font-size: 16px;">
+    <input type="submit" value="MEOW" style="font-size: 16px;">
+</form>
+
+<hr>
+<b>Search Results</b>
+<hr>
+
+<!-- Блок результатов -->
+{% for item in results %}
+<div style="margin-bottom: 15px;">
+    <a href="{{ item.url }}">{{ item.title }}</a><br>
+    <span style="opacity: 0.7;">{{ item.description }}</span>
+</div>
+{% endfor %}
+
+</body>
+</html>

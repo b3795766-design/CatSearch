@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cat Search</title>
+</head>
+
+<body style="font-family: monospace; text-align: center; background-color: #f2e6d9; margin: 5px;">
+
+<!-- ASCII-арт -->
+<pre style="display: inline-block; text-align: left; margin-top: 0; font-size: 12px;">
+
+<span style="color:#0099cc;">     ___________</span>
+<span style="color:#0099cc;">     |  _______  |</span>
+<span style="color:#0099cc;">     | |       | |</span>
+<span style="color:#0099cc;">     | |  >_   | |</span>
+<span style="color:#0099cc;">     | |_______| |</span>
+<span style="color:#0099cc;">     |___________|</span>
+<span style="color:#006688;">        |     |</span>
+<span style="color:#006688;">      __|_____|__</span>
+<span style="color:#006688;">     /           \</span>
+<span style="color:#006688;">    /_____________\</span>
+
+<span style="color:#cc6600;">      /\_/\ </span>
+<span style="color:#cc6600;">     ( o.o )  </span>
+<span style="color:#cc6600;">      > ^ < </span>
+
+</pre>
+
+
+<!-- Заголовок -->
+<div style="font-size: 22px; margin-top: 0;">
+    CatSearch
+</div>
+
+<!-- Описание -->
+<div style="font-size: 12px; margin-top: 8px; max-width: 260px; display: inline-block;">
+    This lightweight search engine is designed for vintage PCs, laptops, and mobile phones.
+</div>
+
+<!-- Детектор устройства -->
+<div id="deviceInfo" style="margin-top: 8px; font-size: 10px; opacity: 0.7;"></div>
+
+<!-- Форма поиска -->
+ <form action="/search" method="GET" style="margin-top: 10px; font-size: 14px;">
+
+    <table style="margin: 0 auto;">
+        <tr>
+            <td style="padding-right: 6px; font-size: 14px;">
+                Scratch:
+            </td>
+
+            <td>
+                <input type="text" name="q" style="width: 160px; max-width: 160px; font-size: 14px;">
+            </td>
+
+            <td style="padding-left: 6px;">
+                <input type="submit" value="MEOW" style="font-size: 14px;">
+            </td>
+        </tr>
+    </table>
+
+</form>
+
+
+<!-- Подпись автора -->
+<div style="margin-top: 20px; font-size: 11px; opacity: 0.8;">
+    [=^.^=] Built by E.U.
+</div>
+
+<script>
+var ua = (navigator.userAgent || "").toLowerCase();
+var device = "Unknown device";
+
+if (ua.indexOf("opera mini") !== -1 || ua.indexOf("mobile") !== -1) {
+    device = "Mobile phone";
+} else if (ua.indexOf("windows") !== -1 || ua.indexOf("mac") !== -1 || ua.indexOf("linux") !== -1) {
+    device = "Desktop or Laptop";
+}
+
+var info = document.getElementById("deviceInfo");
+if (info) info.textContent = "You are using: " + device;
+</script>
+
+</body>
+</html>
